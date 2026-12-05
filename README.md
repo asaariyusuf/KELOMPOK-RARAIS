@@ -37,3 +37,10 @@ biodata-soell
 -Program Studi  : Sistem Informasi
 -Username GitHub: roystheflufygar308
 # KELOMPOK-RARAIS
+
+biodata-soell
+-Nama           : Muhammad Izzatul Islam
+-NPM            : 10126408
+-Kelas          : 1KA01
+-Program Studi  : Sistem Informasi
+-Username GitHub: codenamezaa
