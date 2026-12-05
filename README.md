@@ -5,7 +5,6 @@ Kelas: 1KA01
 Program Studi: Sistem Informasi
 Username GitHub: @asaariyusuf
 # KELOMPOK-RARAIS
-biodata anggota 
 
 biodata-arfa
 Nama: Arfa Putra Pratama
@@ -14,4 +13,11 @@ Kelas: 1KA01
 Program Studi: Sistem Informasi
 Username GitHub: @dugongdarat28
 # KELOMPOK-RARAIS
-biodata anggota 
+
+biodata-ridhojul
+Nama : Muhammad Ridho Juliansyah
+NPM : 10126428
+Kelas : 1KA01
+Program Studi : Sistem Informasi
+Username GitHub : @muhridhojuliansyah-cyber
+# KELOMPOK-RARAIS
