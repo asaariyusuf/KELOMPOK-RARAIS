@@ -5,3 +5,4 @@ Kelas          : 1KA01
 Program Studi  : Sistem Informasi
 Username GitHub: @symsoel16
 # KELOMPOK-RARAIS
+njayyy
