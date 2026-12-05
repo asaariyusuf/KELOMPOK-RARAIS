@@ -35,5 +35,5 @@ biodata-soell
 -NPM            : 10126028
 -Kelas          : 1KA01
 -Program Studi  : Sistem Informasi
--Username GitHub: @ahmadroyhansiregar308@gmail.com
+-Username GitHub: roystheflufygar308
 # KELOMPOK-RARAIS
