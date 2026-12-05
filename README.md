@@ -30,7 +30,7 @@ biodata-soell
 -Username GitHub: @symsoel16
 # KELOMPOK-RARAIS
 
-biodata-soell
+biodata-roy
 -Nama           : Ahmad Royhan Siregar
 -NPM            : 10126028
 -Kelas          : 1KA01
@@ -38,7 +38,7 @@ biodata-soell
 -Username GitHub: roystheflufygar308
 # KELOMPOK-RARAIS
 
-biodata-soell
+biodata-izza
 -Nama           : Muhammad Izzatul Islam
 -NPM            : 10126408
 -Kelas          : 1KA01
