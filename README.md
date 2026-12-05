@@ -29,3 +29,11 @@ biodata-soell
 -Program Studi  : Sistem Informasi
 -Username GitHub: @symsoel16
 # KELOMPOK-RARAIS
+
+biodata-soell
+-Nama           : Ahmad Royhan Siregar
+-NPM            : 10126028
+-Kelas          : 1KA01
+-Program Studi  : Sistem Informasi
+-Username GitHub: @ahmadroyhansiregar308@gmail.com
+# KELOMPOK-RARAIS
